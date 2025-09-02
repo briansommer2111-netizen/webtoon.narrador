@@ -1,0 +1,56 @@
+{
+  "name": "@webtoon-narrador/orc",
+  "version": "1.0.0",
+  "description": "Orquestador Central - UI and workflow coordinator for Webtoon Narrador",
+  "main": "main.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "test": "jest",
+    "dev": "electron .",
+    "start": "electron .",
+    "react-dev": "webpack serve --open"
+  },
+  "keywords": [
+    "webtoon",
+    "narrador",
+    "orchestrator",
+    "ui",
+    "workflow"
+  ],
+  "author": "Webtoon Narrador Team",
+  "license": "MIT",
+  "dependencies": {
+    "@monaco-editor/react": "^4.5.1",
+    "@webtoon-narrador/emv": "^1.0.0",
+    "@webtoon-narrador/gcm": "^1.0.0",
+    "@webtoon-narrador/recm": "^1.0.0",
+    "@webtoon-narrador/reyg": "^1.0.0",
+    "@webtoon-narrador/tspm": "^1.0.0",
+    "axios": "^1.4.0",
+    "electron": "^37.4.0",
+    "express": "^4.18.0",
+    "express-rate-limit": "^6.11.2",
+    "fluent-ffmpeg": "^2.1.2",
+    "helmet": "^6.2.0",
+    "monaco-editor": "^0.39.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "socket.io": "^4.7.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "@babel/preset-react": "^7.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "babel-loader": "^8.0.0",
+    "html-webpack-plugin": "^5.0.0",
+    "jest": "^30.1.2",
+    "ts-loader": "^9.0.0",
+    "typescript": "^5.0.0",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}

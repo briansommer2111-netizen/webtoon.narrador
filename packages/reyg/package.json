@@ -1,0 +1,43 @@
+{
+  "name": "@webtoon-narrador/reyg",
+  "version": "1.0.0",
+  "description": "Módulo integrado de Reconocimiento de Entidades y Guionizado para el sistema Webtoon Narrador",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.js",
+    "docs": "jsdoc -c jsdoc.json"
+  },
+  "keywords": [
+    "nlp",
+    "entity-extraction",
+    "scripting",
+    "narrative-analysis",
+    "webtoon",
+    "storytelling"
+  ],
+  "author": "Webtoon Narrador Team",
+  "license": "MIT",
+  "dependencies": {
+    "@webtoon-narrador/tspm": "^1.0.0",
+    "axios": "1.11.0",
+    "compromise": "^14.10.0",
+    "fs-extra": "^11.1.0",
+    "natural": "^5.2.3",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "jest": "^30.1.2",
+    "jsdoc": "^4.0.4",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

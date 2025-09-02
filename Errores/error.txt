@@ -1,0 +1,144 @@
+Aplicaci├│n OrC iniciada
+Inicializando m├│dulo OrC...
+Inicializando m├│dulo OrC (Orquestador Central)...
+[2025-09-01T20:58:30.960Z] [INFO] Inicializando m├│dulo TSPM... {}
+[2025-09-01T20:58:30.963Z] [INFO] Conectando con SPM... {}
+Database initialized successfully at: C:\Users\Pc\Desktop\Webtoon narrador\packages\spm\data\database.sqlite
+Chronological Database Module initialized successfullykspace=packages/orc &
+Storage structure initialized successfully
+Multimedia Storage Module initialized successfully
+Business Logic Module initialized successfully
+SPM Module initialized successfully
+[2025-09-01T20:58:31.052Z] [INFO] Conexi├│n con SPM establecida {}
+[2025-09-01T20:58:31.053Z] [INFO] M├│dulo TSPM inicializado correctamente {}
+Inicializando adaptadores de m├│dulos...
+Inicializando adaptador TSPM...
+[2025-09-01T20:58:31.056Z] [INFO] Inicializando m├│dulo TSPM... {}
+[2025-09-01T20:58:31.059Z] [INFO] Conectando con SPM... {}
+Database initialized successfully at: C:\Users\Pc\Desktop\Webtoon narrador\packages\spm\data\database.sqlite
+Chronological Database Module initialized successfully
+Storage structure initialized successfully
+Multimedia Storage Module initialized successfully
+Business Logic Module initialized successfully
+SPM Module initialized successfully
+[2025-09-01T20:58:31.067Z] [INFO] Conexi├│n con SPM establecida {}
+[2025-09-01T20:58:31.068Z] [INFO] M├│dulo TSPM inicializado correctamente {}
+Adaptador TSPM inicializado correctamente
+Inicializando adaptador REyG...
+[2025-09-01T20:58:31.070Z] [INFO] Inicializando m├│dulo TSPM... {}
+[2025-09-01T20:58:31.071Z] [INFO] Conectando con SPM... {}
+Inicializando adaptador GCM...
+Inicializando m├│dulo GCM...
+[2025-09-01T20:58:31.076Z] [INFO] Inicializando m├│dulo TSPM... {}
+[2025-09-01T20:58:31.077Z] [INFO] Conectando con SPM... {}
+Inicializando adaptador EmV...
+Inicializando m├│dulo EmV (Ensamblador de Videos)...
+[2025-09-01T20:58:31.079Z] [INFO] Inicializando m├│dulo TSPM... {}
+[2025-09-01T20:58:31.080Z] [INFO] Conectando con SPM... {}
+Inicializando adaptador RECM...
+Inicializando m├│dulo RECM (Reensamblador y Editor de Contenido Multimedia)...
+Inicializando adaptador TSPM para RECM...
+[2025-09-01T20:58:31.082Z] [INFO] Inicializando m├│dulo TSPM... {}
+[2025-09-01T20:58:31.083Z] [INFO] Conectando con SPM... {}
+Database initialized successfully at: C:\Users\Pc\Desktop\Webtoon narrador\packages\spm\data\database.sqlite
+Chronological Database Module initialized successfully
+Database initialized successfully at: C:\Users\Pc\Desktop\Webtoon narrador\packages\spm\data\database.sqlite
+Chronological Database Module initialized successfully
+Database initialized successfully at: C:\Users\Pc\Desktop\Webtoon narrador\packages\spm\data\database.sqlite
+Chronological Database Module initialized successfully
+Database initialized successfully at: C:\Users\Pc\Desktop\Webtoon narrador\packages\spm\data\database.sqlite
+Chronological Database Module initialized successfully
+Storage structure initialized successfully
+Multimedia Storage Module initialized successfully
+Business Logic Module initialized successfully
+SPM Module initialized successfully
+[2025-09-01T20:58:31.100Z] [INFO] Conexi├│n con SPM establecida {}
+[2025-09-01T20:58:31.100Z] [INFO] M├│dulo TSPM inicializado correctamente {}
+TextProcessor initialized successfully
+Local NLP Processor initialized successfully
+Storage structure initialized successfully
+Multimedia Storage Module initialized successfully
+Business Logic Module initialized successfully
+SPM Module initialized successfully
+[2025-09-01T20:58:31.124Z] [INFO] Conexi├│n con SPM establecida {}
+[2025-09-01T20:58:31.125Z] [INFO] M├│dulo TSPM inicializado correctamente {}
+M├│dulo GCM inicializado correctamente
+Adaptador GCM inicializado correctamente
+Storage structure initialized successfully
+Multimedia Storage Module initialized successfully
+Business Logic Module initialized successfully
+SPM Module initialized successfully
+[2025-09-01T20:58:31.129Z] [INFO] Conexi├│n con SPM establecida {}
+[2025-09-01T20:58:31.130Z] [INFO] M├│dulo TSPM inicializado correctamente {}
+Inicializando procesador FFmpeg...
+Storage structure initialized successfully
+Multimedia Storage Module initialized successfully
+Business Logic Module initialized successfully
+SPM Module initialized successfully
+[2025-09-01T20:58:31.134Z] [INFO] Conexi├│n con SPM establecida {}
+[2025-09-01T20:58:31.134Z] [INFO] M├│dulo TSPM inicializado correctamente {}
+Adaptador TSPM inicializado correctamente
+Inicializando gestor de versiones...
+Gestor de versiones inicializado correctamente
+Inicializando editor de video...
+Editor de video inicializado correctamente
+Inicializando editor de audio...
+Editor de audio inicializado correctamente
+Inicializando editor de im├ígenes...
+Editor de im├ígenes inicializado correctamente
+Inicializando editor de metadatos...
+Editor de metadatos inicializado correctamente
+M├│dulo RECM inicializado correctamente
+Adaptador RECM inicializado correctamente
+LLM Connector initialized successfully
+Hybrid Processor initialized successfully
+REyG Module initialized successfully
+Adaptador REyG inicializado correctamente
+FFmpeg est├í disponible
+Procesador FFmpeg inicializado correctamente
+M├│dulo EmV inicializado correctamente
+Adaptador EmV inicializado correctamente
+Adaptadores de m├│dulos inicializados correctamente
+Inicializando coordinador de m├│dulos...
+Coordinador de m├│dulos inicializado correctamente
+Inicializando gestor de flujo de trabajo...
+Gestor de flujo de trabajo inicializado correctamente
+Inicializando controlador de interfaz de usuario...
+Controlador de interfaz de usuario inicializado correctamente
+M├│dulo OrC inicializado correctamente
+M├│dulo OrC inicializado correctamente
+[12532:0901/175901.477:ERROR:CONSOLE:1] "Request Autofill.enable failed. {"code":-32601,"message":"'Autofill.enable' wasn't found"}", source: devtools://devtools/bundled/core/protocol_client/protocol_client.js (1)
+[12532:0901/175901.478:ERROR:CONSOLE:1] "Request Autofill.setAddresses failed. {"code":-32601,"message":"'Autofill.setAddresses' wasn't found"}", source: devtools://devtools/bundled/core/protocol_client/protocol_client.js (1)
+
+
+
+en otra terminal
+
+C:\Users\Pc\Desktop\Webtoon narrador>npm run react-dev --workspace=packages/orc
+
+> @webtoon-narrador/orc@1.0.0 react-dev
+> webpack serve --open
+
+<i> [webpack-dev-server] Project is running at:
+<i> [webpack-dev-server] Loopback: http://localhost:3000/
+<i> [webpack-dev-server] On Your Network (IPv4): http://192.168.1.10:3000/
+<i> [webpack-dev-server] Content not from webpack is served from 'C:\Users\Pc\Desktop\Webtoon narrador\packages\orc\dist' directory
+<i> [webpack-dev-server] 404s will fallback to '/index.html'
+<i> [webpack-dev-middleware] wait until bundle finished: /
+asset bundle.js 1.4 MiB [emitted] (name: main)
+asset index.html 338 bytes [emitted]
+runtime modules 26.9 KiB 12 modules
+modules by path ../../node_modules/ 1.22 MiB 44 modules
+modules by path ./src/ui/ 46 KiB
+  modules by path ./src/ui/components/*.js 13.1 KiB
+    ./src/ui/components/ProjectExplorer.js 5.2 KiB [built] [code generated]
+    ./src/ui/components/ChatBotPanel.js 4.71 KiB [built] [code generated]
+    ./src/ui/components/TextEditor.js 3.19 KiB [built] [code generated]
+  modules by path ./src/ui/*.js 20.4 KiB
+    ./src/ui/index.js 318 bytes [built] [code generated]
+    ./src/ui/App.js 20.1 KiB [built] [code generated]
+  modules by path ./src/ui/views/*.js 12.5 KiB
+    ./src/ui/views/DashboardView.js 2.87 KiB [built] [code generated]
+    ./src/ui/views/ProjectView.js 9.59 KiB [built] [code generated]
+external "events" 42 bytes [built] [code generated]
+webpack 5.101.3 compiled successfully in 2576 ms

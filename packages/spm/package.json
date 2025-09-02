@@ -1,0 +1,26 @@
+{
+  "name": "@webtoon-narrador/spm",
+  "version": "1.0.0",
+  "description": "Sistema de Persistencia de Memoria (SPM) - Módulo principal de almacenamiento y gestión de datos",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": ["persistence", "memory", "database", "multimedia", "versioning"],
+  "author": "Webtoon Narrador Team",
+  "license": "MIT",
+  "dependencies": {
+    "sqlite3": "^5.0.2",
+    "uuid": "^11.1.0",
+    "fs-extra": "^11.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.1.2",
+    "nodemon": "^2.0.12",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

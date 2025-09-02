@@ -1,0 +1,29 @@
+{
+  "name": "@webtoon-narrador/emv",
+  "version": "1.0.0",
+  "description": "Módulo Ensamblador de Videos para el sistema Webtoon Narrador",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/simple-test.js",
+    "demo": "node demo.js",
+    "dev": "nodemon src/index.js",
+    "example": "node examples/basic-usage.js"
+  },
+  "keywords": ["video", "assembly", "ffmpeg", "webtoon", "multimedia"],
+  "author": "Webtoon Narrador Team",
+  "license": "MIT",
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.2",
+    "fs-extra": "^11.1.0",
+    "uuid": "^11.1.0",
+    "@webtoon-narrador/tspm": "^1.0.0"
+  },
+  "devDependencies": {
+    "jest": "^30.1.2",
+    "nodemon": "^2.0.12",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

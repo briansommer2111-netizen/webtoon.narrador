@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "username": "admin",
+    "email": "admin@webtoon-narrador.local",
+    "password": "eafce954094fa3b7854bd42d70734f1ae74bb5fd91e29fd456b2ff4fe0b1913fb0ad8a88621b345b4d8021283f516f573593301285f8792982af960b7cd3be71",
+    "salt": "f66b1707d4c943ab1bd99a78c6115bd826f834f21d3c7d372e5aace643f720d9",
+    "role": "admin",
+    "createdAt": "2025-09-02T19:53:04.278Z",
+    "lastLogin": "2025-09-02T21:41:17.295Z"
+  },
+  {
+    "id": "1756849058210",
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "ded288bd24de76707ffabd5b303d67ab50dd12c38c6b5047d71dfb3de231d50e5166bf323e0d61bb63e0b1634ad61e289535b81374ca6aab2abe7384cb1f863a",
+    "salt": "a7effffbd09f20dc58c01eea02b25270b59319de42e94a620a3b2a7006d4e1b1",
+    "role": "user",
+    "createdAt": "2025-09-02T21:37:38.210Z",
+    "lastLogin": "2025-09-02T21:37:38.221Z"
+  }
+]

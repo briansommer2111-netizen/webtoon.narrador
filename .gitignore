@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build & Temp
+dist/
+build/
+temp/
+tmp/
+packages/orc/src/ui/bundle.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Test Coverage
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/

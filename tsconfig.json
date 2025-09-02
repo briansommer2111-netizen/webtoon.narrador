@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/orc" },
+    { "path": "./packages/spm" },
+    { "path": "./packages/emv" },
+    { "path": "./packages/tspm" },
+    { "path": "./packages/reyg" },
+    { "path": "./packages/gcm" },
+    { "path": "./packages/recm" }
+  ]
+}

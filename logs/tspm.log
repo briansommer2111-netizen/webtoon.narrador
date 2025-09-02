@@ -1,0 +1,16 @@
+{"timestamp":"2025-09-01T00:54:45.503Z","level":"info","message":"Inicializando módulo TSPM...","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.507Z","level":"info","message":"Módulo TSPM inicializado correctamente","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.507Z","level":"info","message":"Conexión con SPM establecida","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.506Z","level":"info","message":"Conectando con SPM...","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.648Z","level":"info","message":"Cerrando módulo TSPM...","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.649Z","level":"info","message":"Conexión con SPM cerrada","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.649Z","level":"info","message":"Módulo TSPM cerrado correctamente","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:54:45.649Z","level":"info","message":"Cerrando conexión con SPM...","metadata":{},"pid":18532}
+{"timestamp":"2025-09-01T00:59:30.604Z","level":"info","message":"Inicializando módulo TSPM...","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.609Z","level":"info","message":"Conectando con SPM...","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.609Z","level":"info","message":"Conexión con SPM establecida","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.610Z","level":"info","message":"Módulo TSPM inicializado correctamente","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.811Z","level":"info","message":"Cerrando módulo TSPM...","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.812Z","level":"info","message":"Conexión con SPM cerrada","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.812Z","level":"info","message":"Módulo TSPM cerrado correctamente","metadata":{},"pid":18124}
+{"timestamp":"2025-09-01T00:59:30.812Z","level":"info","message":"Cerrando conexión con SPM...","metadata":{},"pid":18124}
